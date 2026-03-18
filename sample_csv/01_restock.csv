@@ -1,0 +1,6 @@
+sku,warehouse,transaction_type,quantity,timestamp
+SKU-E001,WH-Jakarta,restock,100,2026-03-01T08:00:00
+SKU-E002,WH-Jakarta,restock,50,2026-03-01T08:05:00
+SKU-E003,WH-Surabaya,restock,200,2026-03-01T08:10:00
+SKU-E004,WH-Surabaya,restock,75,2026-03-01T08:15:00
+SKU-E005,WH-Bandung,restock,120,2026-03-01T08:20:00

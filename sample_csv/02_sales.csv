@@ -1,0 +1,6 @@
+sku,warehouse,transaction_type,quantity,timestamp
+SKU-E001,WH-Jakarta,sale,10,2026-03-10T09:00:00
+SKU-E002,WH-Jakarta,sale,5,2026-03-10T09:30:00
+SKU-E003,WH-Surabaya,sale,20,2026-03-10T10:00:00
+SKU-E004,WH-Surabaya,sale,8,2026-03-10T10:15:00
+SKU-E005,WH-Bandung,sale,15,2026-03-10T11:00:00

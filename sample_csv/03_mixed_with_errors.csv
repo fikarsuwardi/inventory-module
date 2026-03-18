@@ -1,0 +1,9 @@
+sku,warehouse,transaction_type,quantity,timestamp
+SKU-E001,WH-Jakarta,restock,30,2026-03-15T08:00:00
+SKU-E002,WH-Jakarta,sale,3,2026-03-15T08:10:00
+SKU-E003,WH-Surabaya,adjustment,-10,2026-03-15T08:20:00
+,WH-Jakarta,restock,50,2026-03-15T08:30:00
+SKU-E004,WH-Surabaya,sale,abc,2026-03-15T08:40:00
+SKU-E005,WH-Bandung,unknown_type,10,2026-03-15T08:50:00
+SKU-E004,WH-Surabaya,restock,40,2026-03-15T09:00:00
+SKU-E005,WH-Bandung,adjustment,5,2026-03-15T09:10:00

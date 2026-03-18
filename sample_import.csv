@@ -1,0 +1,10 @@
+sku,warehouse,transaction_type,quantity,timestamp
+SKU-E001,WH-East,restock,100,2026-03-01T09:00:00
+SKU-E002,WH-West,sale,5,2026-03-01T10:30:00
+SKU-F001,WH-Central,restock,50,2026-03-01T11:00:00
+SKU-S001,WH-East,adjustment,-10,2026-03-01T12:00:00
+SKU-E003,WH-West,sale,3,2026-03-02T09:00:00
+,WH-East,restock,10,2026-03-02T10:00:00
+SKU-E004,WH-East,badtype,20,2026-03-02T11:00:00
+SKU-F002,WH-West,restock,abc,2026-03-02T12:00:00
+SKU-S002,WH-Central,sale,2,2026-03-03T09:00:00
